@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "wedding-site",
+      "runtimeExecutable": "pwsh",
+      "runtimeArgs": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "C:\\Desenvolvimento\\Pessoal\\casamento-mariana-thiago\\serve.ps1"],
+      "port": 8080
+    }
+  ]
+}
